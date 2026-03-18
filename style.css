@@ -1,0 +1,278 @@
+body{
+    margin: 0%;
+    padding: 0%;
+background: linear-gradient(90deg,rgba(193, 131, 235, 1) 0%, rgba(29, 85, 253, 1) 0%, rgba(69, 243, 252, 1) 100%);
+    background-repeat: no-repeat;
+    
+}
+
+.navbar{
+    background: linear-gradient(90deg,rgba(131, 152, 235, 1) 100%, rgba(29, 85, 253, 1) 100%, rgba(69, 243, 252, 1) 0%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+  
+   
+}
+.logo{
+    font-size:30px;
+    display: flex;
+    align-items: center;
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(163, 230, 252);
+    background-repeat: no-repeat;
+    
+}
+
+.navbar{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+  
+   
+}
+.logo{
+    font-size:30px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    height: 70px;
+   margin-right: 10px;
+    
+}
+
+.meu li{
+    list-style: none;
+}
+.meu li{
+    display: inline-block;
+    padding: 0px 20px;
+    
+}
+.meu li a:hover{
+    cursor: pointer;
+    color: rgb(64, 98, 232);
+    
+    
+}
+
+.meu a{
+    text-decoration: none;
+}
+
+
+.ref{
+    background-color: rgba(0, 0, 0,0.4);
+    width:30%;
+    margin: 250px auto;
+    padding: 10px 30px 20px;
+    font-size: 30px;
+    border-radius: 6px;
+    color: aliceblue;
+}
+
+.ref h2{
+    text-align: left;
+
+}
+.ref label{
+    display: block;
+    font-size: 30px;
+    
+}
+
+.input input{
+    width: 200px;
+    font-size: 1.0em;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 10px;
+    padding: 10px 10px;
+    box-sizing: border-box;
+    margin: 10px;
+
+    
+
+}
+.chek input{
+    transform: scale(1.5);
+    margin: 10px;
+}
+
+.search{
+    text-align: center;
+    }
+
+    button{
+        background-color: rgb(64, 64, 251);
+        font-size: 30px;
+        color: aliceblue;
+        border-radius: 6px;
+        box-shadow: 0px5px6px;
+    }
+
+    .tit h2{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+.footer {
+    background-color: rgb(75, 75, 253);
+    display: flex;
+    width:100%;
+    justify-content: center;
+    color: aliceblue;
+
+
+}
+
+.footer-box1{
+    margin-right: 200px;
+    
+}
+
+.footer a{
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+}
+
+.footer h3{
+   border-bottom: solid 3px;
+   width: auto;
+}
+
+.footer ul{
+    list-style-type:square;
+}
+
+.footer a:hover{
+    color: #f6ee5c;
+
+
+}
+
+.meu li{
+    list-style: none;
+}
+.meu li{
+    display: inline-block;
+    padding: 0px 20px;
+    
+}
+.meu li a:hover{
+    cursor: pointer;
+    color: rgb(64, 98, 232);
+    
+    
+}
+
+.meu a{
+    text-decoration: none;
+}
+
+
+.ref{
+    background-color: rgba(0, 0, 0,0.4);
+    width:30%;
+    margin: 250px auto;
+    padding: 10px 30px 20px;
+    font-size: 30px;
+    border-radius: 6px;
+    color: aliceblue;
+}
+
+.ref h2{
+    text-align: left;
+
+}
+.ref label{
+    display: block;
+    font-size: 30px;
+    
+}
+
+.input input{
+    width: 200px;
+    font-size: 1.0em;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 10px;
+    padding: 10px 10px;
+    box-sizing: border-box;
+    margin: 10px;
+
+    
+
+}
+.chek input{
+    transform: scale(1.5);
+    margin: 10px;
+}
+
+.search{
+    text-align: center;
+    }
+
+    button{
+        background-color: rgb(64, 64, 251);
+        font-size: 30px;
+        color: aliceblue;
+        border-radius: 6px;
+        box-shadow: 0px5px6px;
+    }
+
+    .tit h2{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+.footer {
+    background-color: rgb(75, 75, 253);
+    display: flex;
+    width:100%;
+    justify-content: center;
+    color: aliceblue;
+
+
+}
+
+.footer-box1{
+    margin-right: 200px;
+    
+}
+
+.footer a{
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+}
+
+.footer h3{
+   border-bottom: solid 3px;
+   width: auto;
+}
+
+.footer ul{
+    list-style-type:square;
+}
+
+.footer a:hover{
+    color: #f6ee5c;
+
+
+}
+
